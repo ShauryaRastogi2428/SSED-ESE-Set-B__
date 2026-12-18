@@ -1,6 +1,6 @@
 # Campus Eats — SSED ESE Set B
 
-**Shaurya Rastogi | 202401100400172**
+**Ronak Goel | 202401100400159**
 
 The Angular demo frontend runs behind Nginx and forwards relative API requests to the Spring Boot service. MySQL stores submitted orders using JDBC and a persistent volume. Prometheus scrapes Spring Boot in-cluster and Grafana provisions the dashboard and alert.
 
