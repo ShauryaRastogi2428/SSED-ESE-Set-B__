@@ -1,0 +1,14 @@
+docker push localhost:5001/food-ordering-backend:v1
+The push refers to repository [localhost:5001/food-ordering-backend]
+061e132f6062: Pushed
+c2d34507a29a: Waiting
+07873f573b71: Pushed
+c2d34507a29a: Pushed
+64ead124f30b: Pushed
+4072d80f1a35: Pushed
+469d6a4aaa4e: Pushed
+7ee0a70809d4: Pushed
+e03bc41d4825: Pushed
+44136fa355b3: Mounted from food-ordering-frontend
+91277983ca6e: Pushed
+v1: digest: sha256:22cf50445da24462fcc0c00da9b1dd7e91ebdb3ca85b33e6af1ea21c7ed90783 size: 856

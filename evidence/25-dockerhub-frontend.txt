@@ -1,0 +1,13 @@
+docker push ronak0987/food-ordering-frontend:v1
+The push refers to repository [docker.io/ronak0987/food-ordering-frontend]
+...
+371c194eb551: Waiting
+1dbf173d44d8: Waiting
+7180d45279a3: Waiting
+1dbf173d44d8: Mounted from library/nginx
+7180d45279a3: Waiting
+7180d45279a3: Waiting
+7180d45279a3: Waiting
+371c194eb551: Pushed
+7180d45279a3: Pushed
+v1: digest: sha256:28b2d45267f73307247fcef9a6cff0d9d77a2f26b38e752d257cddab3a3c1d2c size: 856

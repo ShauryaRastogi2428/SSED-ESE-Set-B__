@@ -1,0 +1,6 @@
+docker logs food-grafana-provision-check 2>&1 | Select-String "finished to provision|alert rule evaluation enabled"; Get-Content ../prometheus-check.log
+logger=provisioning.alerting t=2026-12-18T08:16:08.879223762Z level=info msg="finished to provision alerting"
+logger=provisioning.dashboard t=2026-12-18T08:16:09.007033694Z level=info msg="finished to provision dashboards"
+logger=ngalert t=2026-12-18T08:16:09.014143446Z level=info msg="Primary node, alert rule evaluation enabled"
+Checking /etc/prometheus/prometheus.yml
+ SUCCESS: /etc/prometheus/prometheus.yml is valid prometheus config file syntax

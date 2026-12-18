@@ -1,0 +1,8 @@
+kubectl get deployment backend frontend -n food-ordering -o custom-columns="NAME:.metadata.name,CPU_REQUEST:.spec.template.spec.containers[*].resources.requests.cpu,MEM_REQUEST:.spec.template.spec.containers[*].resources.requests.memory,CPU_LIMIT:.spec.template.spec.containers[*].resources.limits.cpu,MEM_LIMIT:.spec.template.spec.containers[*].resources.limits.memory"; kubectl get deployment backend -n food-ordering -o jsonpath="{.spec.template.spec.containers[0].livenessProbe.httpGet.path} {.spec.template.spec.containers[0].readinessProbe.httpGet.path}"; Invoke-RestMethod http://localhost:8081/health
+NAME       CPU_REQUEST   MEM_REQUEST   CPU_LIMIT   MEM_LIMIT
+backend    100m          256Mi         1           768Mi
+frontend   50m           64Mi          500m        128Mi
+/health /health
+status
+------
+ok

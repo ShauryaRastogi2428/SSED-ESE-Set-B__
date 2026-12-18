@@ -1,0 +1,8 @@
+kubectl config current-context; kubectl get nodes; kubectl get namespace food-ordering; kubectl get storageclass
+kind-food-ordering
+NAME                          STATUS   ROLES           AGE   VERSION
+food-ordering-control-plane   Ready    control-plane   10m   v1.32.2
+NAME            STATUS   AGE
+food-ordering   Active   9m33s
+NAME                 PROVISIONER             RECLAIMPOLICY   VOLUMEBINDINGMODE      ALLOWVOLUMEEXPANSION   AGE
+standard (default)   rancher.io/local-path   Delete          WaitForFirstConsumer   false                  10m

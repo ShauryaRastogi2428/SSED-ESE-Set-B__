@@ -1,0 +1,4 @@
+kubectl exec deploy/mysql -- mysql (using credentials from Secret) -e "SELECT id,items,created_at FROM orders;"
+id	items	created_at
+FOOD-1608e277-45c0-4e68-8c1c-1ad95e8867c8	[{"id": 1, "name": "Margherita Pizza", "price": 249}]	2026-12-18 08:29:22
+mysql: [Warning] Using a password on the command line interface can be insecure.
