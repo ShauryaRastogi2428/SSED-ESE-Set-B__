@@ -1,3 +1,0 @@
-python load.py
-Delay test started. Three concurrent workers, 1800 ms per menu request.
-Completed 378 successful delayed requests.
