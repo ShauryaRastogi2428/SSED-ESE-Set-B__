@@ -10,18 +10,18 @@ Run from the repository root with Docker and kubectl configured. For a new local
 
 ~~~powershell
 kind create cluster --name food-ordering
-docker build -t ronak0987/food-ordering-frontend:v1 frontend
-docker build -t ronak0987/food-ordering-backend:v1 backend
-docker push ronak0987/food-ordering-frontend:v1
-docker push ronak0987/food-ordering-backend:v1
+docker build -t shaurya0987/food-ordering-frontend:v1 frontend
+docker build -t shaurya0987/food-ordering-backend:v1 backend
+docker push shaurya0987/food-ordering-frontend:v1
+docker push shaurya0987/food-ordering-backend:v1
 ~~~
 
 The intended image tags are listed above. Both images were successfully pushed to Docker Hub after retrying the first TLS timeout. Public registry pages are [frontend](https://hub.docker.com/r/ronak0987/food-ordering-frontend) and [backend](https://hub.docker.com/r/ronak0987/food-ordering-backend). The lab also uses a local OCI registry at http://localhost:5001.
 
 ~~~powershell
 docker run -d --name food-ordering-registry -p 127.0.0.1:5001:5000 registry:2
-docker tag ronak0987/food-ordering-frontend:v1 localhost:5001/food-ordering-frontend:v1
-docker tag ronak0987/food-ordering-backend:v1 localhost:5001/food-ordering-backend:v1
+docker tag shaurya0987/food-ordering-frontend:v1 localhost:5001/food-ordering-frontend:v1
+docker tag shaurya0987/food-ordering-backend:v1 localhost:5001/food-ordering-backend:v1
 docker push localhost:5001/food-ordering-frontend:v1
 docker push localhost:5001/food-ordering-backend:v1
 Invoke-RestMethod http://localhost:5001/v2/_catalog
